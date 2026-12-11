@@ -1,3 +1,7 @@
+[!WARNING] This repository is deprecated and no longer maintained.
+Please check the documentation.
+
+
 ### Important: This fork of CosmicMind Material Library sets the iOS deployment target to 11.0 to allow build the library with Xcode 15.
 
 # Material
